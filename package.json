@@ -1,0 +1,28 @@
+{
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "clean": "rimraf src/.observablehq/cache",
+    "build": "observable build",
+    "dev": "observable preview",
+    "deploy": "observable deploy",
+    "observable": "observable"
+  },
+  "dependencies": {
+    "@observablehq/framework": "^1.13.3",
+    "@observablehq/stdlib": "^5.8.8",
+    "katex": "^0.16.25",
+    "rehype-katex": "^7.0.1",
+    "remark-math": "^6.0.0"
+  },
+  "devDependencies": {
+    "d3": "^7.9.0",
+    "rimraf": "^5.0.5",
+    "vega": "^5",
+    "vega-lite": "^5",
+    "vega-lite-api": "^5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
